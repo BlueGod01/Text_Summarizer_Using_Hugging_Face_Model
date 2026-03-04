@@ -12,7 +12,7 @@ An end-to-end Machine Learning Operations (MLOps) project for text summarization
 - **Cloud/Integration**: Boto3 (AWS S3)
 - **Utilities**: `pandas`, `py7zr`, `tqdm`, `PyYAML`
 
-## 🏗️ Project Architecture & Workflow
+##  Project Architecture & Workflow
 
 The project is structured around a modular MLOps architecture. The workflow follows these sequential stages:
 
